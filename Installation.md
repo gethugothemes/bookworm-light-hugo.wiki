@@ -9,3 +9,10 @@ The basic process of setting up local development is roughly the same in every t
 
  
 > Now that you've got your theme running and understand the compiling process, let's discuss the proper ways to edit and customize your theme. You can directly customize your template from the source file. For a better experience, open the whole theme folder with a text-editor or IDE (i.e. [Visual Studio Code](https://code.visualstudio.com/)).
+
+---
+
+### Quick Links
+-   **[Installation](./installation)**
+-   **[Configuration](./configuration)**
+-   **[Maintain Pages](./Maintain-Pages)**
