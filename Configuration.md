@@ -144,3 +144,10 @@ link = "plugins/bootstrap/bootstrap.min.css"
 [[params.plugins.js]]
 link = "plugins/bootstrap/bootstrap.min.js"
 ```
+
+---
+
+### Quick Links
+-   **[Installation](./installation)**
+-   **[Configuration](./configuration)**
+-   **[Maintain Pages](./Maintain-Pages)**
