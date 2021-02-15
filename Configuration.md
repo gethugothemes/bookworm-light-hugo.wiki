@@ -1,6 +1,6 @@
 ### Site configuration
 
-You will see a `config.toml` file in the `exampleSite` folder. Which gives you the ability to configure your site, such as `changing logo`, `changing primary-color` or `customize navigation`.
+You will see a `config.toml` file in the `exampleSite` folder. Which gives you the ability to configure your site, such as changing `logo`, `primary-color`, or `customize navigation`.
 
 ### Default configuration
 
@@ -89,7 +89,7 @@ Navigation loop starts with `[[menu.main]]` heading.
  * `name` is for the navigation item name.
  * `URL` is for the page URL, just give the page name here, it will automatically add the base URL from your site. like if you want to give the about page URL here, just type `URL = about`.
  * `weight` is for your navigation sorting, the smaller number weight will show first.
- * For `dropdown menu` you need to add another attribute called `hasChildren = true` and remove `URL`. then give 1 tab space for understanding Hugo that is a children menu item. Then copy and paste this `[[menu.main]]` again, then give the `parent =` attribute here. parent name should be the dropdown item name, then give the page `name` and `URL`.
+ * For `dropdown menu` you need to add another attribute called `hasChildren = true` and remove `URL`. then give 1 tab space for understanding Hugo that is a children's menu item. Then copy and paste this `[[menu.main]]` again, then give the `parent =` attribute here. parent name should be the dropdown item name, then give the page `name` and `URL`.
 
 ```toml
 # regular menu
@@ -129,7 +129,7 @@ color_primary = "#01AD9F"
 
 ### Plugins
 
-We used many third-party plugins to build a theme, such as `bootstrap`, `jQuery`, `icon pack` etc. For maintain plugins easily, we build a custom loop, so the user can easily understand which plugins we used, or add more plugins in this loop.
+We used many third-party plugins to build a theme, such as `bootstrap`, `jQuery`, `icon pack` etc. To maintain plugins easily, we build a custom loop, so the user can easily understand which plugins we used, or add more plugins in this loop.
 
 ##### CSS plugins loop item
 ```toml
