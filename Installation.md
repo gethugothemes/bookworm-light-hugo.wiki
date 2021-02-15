@@ -13,6 +13,5 @@ The basic process of setting up local development is roughly the same in every t
 ---
 
 ### Quick Links
--   **[Installation](./installation)**
 -   **[Configuration](./configuration)**
 -   **[Maintain Pages](./Maintain-Pages)**
