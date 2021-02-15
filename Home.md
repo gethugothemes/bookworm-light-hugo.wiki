@@ -6,10 +6,9 @@ Demo site - [https://demo.gethugothemes.com/bookworm/](https://demo.gethugotheme
 
 ExampleSite can be found here: [exampleSite](https://github.com/gethugothemes/bookworm/tree/master/exampleSite). The demo is built up with exampleSite as the source.
 
-## Quick Links
+---
 
--   ### [Installation](./installation)
-
--   ### [Configuration](./configuration)
-
--   ### [Maintain Pages](./Maintain-Pages)
+### Quick Links
+-   **[Installation](./installation)**
+-   **[Configuration](./configuration)**
+-   **[Maintain Pages](./Maintain-Pages)**
