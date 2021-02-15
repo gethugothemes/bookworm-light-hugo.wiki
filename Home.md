@@ -12,4 +12,4 @@ ExampleSite can be found here: [exampleSite](https://github.com/gethugothemes/bo
 
 -   ### [Configuration](./configuration)
 
--   ### [Add/Remove Author](./author)
+-   ### [Maintain Pages](./Maintain-Pages)
