@@ -1,4 +1,4 @@
 -   **[Home](./Home)**
     -   **[Installation](./Installation)**
     -   **[Configuration](./Configuration)**
-    -   **[Maintain Pages](./Pages)**
+    -   **[Maintain Pages](./Maintain-Pages)**
